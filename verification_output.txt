@@ -1,0 +1,12 @@
+6.18.67-scicoreos-g10
+[    0.000000] SciCoreOS Boot Banner: Custom Linux 6.18.67-scicoreos-g10 (Group 10)
+scicoreos_hello returned: 42
+scicoreos_sum(15, 27) returned: 42
+[  352.742929] SciCoreOS syscall: scicoreos_hello invoked (Group 10)
+[  352.744154] SciCoreOS syscall: scicoreos_sum(15, 27) = 42
+[  635.766612] SciCoreOS syscall: scicoreos_hello invoked (Group 10)
+[  635.766850] SciCoreOS syscall: scicoreos_sum(15, 27) = 42
+[10854.083360] SciCoreOS syscall: scicoreos_hello invoked (Group 10)
+[10854.083812] SciCoreOS syscall: scicoreos_sum(15, 27) = 42
+[11788.830399] SciCoreOS syscall: scicoreos_hello invoked (Group 10)
+[11788.830545] SciCoreOS syscall: scicoreos_sum(15, 27) = 42
