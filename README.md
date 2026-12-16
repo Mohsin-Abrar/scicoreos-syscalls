@@ -16,3 +16,6 @@ Custom Linux kernel **6.18.67-scicoreos-g10** built and verified on Ubuntu 24.04
 gcc -Wall -Wextra -o test_syscalls test_syscalls.c
 ./test_syscalls
 sudo dmesg | grep -i "SciCoreOS" | tail -n 15
+
+## Milestone 2 — CPU Scheduler (`milestone2-scheduler/`)
+Added custom `150 ms` `SCHED_RR` timeslice patch (`linux-6.18.67-scicoreos-g10`), `/proc/schedinfo_g10` module with policy/nice filtering, `schedtest` benchmark, and captured verification output.

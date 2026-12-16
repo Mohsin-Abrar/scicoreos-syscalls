@@ -1,0 +1,23 @@
+=== uname -r ===
+6.18.67-scicoreos-g10
+=== sched_rr_timeslice_ms ===
+150
+=== /proc/schedinfo_g10 ===
+# Group 10 | policy_filter=2 | nice=[-20..19]
+PID      COMM                 NICE   POLICY          NVCSW        NIVCSW      
+1460     rtkit-daemon         1      SCHED_RR        276          0           
+2018     pw-data-loop         0      SCHED_RR        10           1           
+2001     pw-data-loop         0      SCHED_RR        2            0           
+2002     pw-data-loop         0      SCHED_RR        2            0           
+2015     pw-data-loop         0      SCHED_RR        2            0           
+2251     KMS thread           0      SCHED_RR        5976         46          
+=== schedtest ===
+Running schedtest (2.0s per worker)...
+PID=4115   nice_high_10       cpu_time=1.990s wall=2.000s cpu_share=99.51% sink=83082225
+Running schedtest (2.0s per worker)...
+PID=4116   nice_low_-5        cpu_time=1.993s wall=2.000s cpu_share=99.65% sink=83337926
+Running schedtest (2.0s per worker)...
+PID=4117   rr_prio_10         cpu_time=1.999s wall=2.000s cpu_share=99.97% sink=82837383
+Running schedtest (2.0s per worker)...
+PID=4118   rr_prio_20         cpu_time=1.999s wall=2.000s cpu_share=99.97% sink=83341972
+Running schedtest (2.0s per worker)...

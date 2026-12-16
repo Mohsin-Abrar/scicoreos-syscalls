@@ -1,0 +1,8 @@
+--- a/include/linux/sched/rt.h
++++ b/include/linux/sched/rt.h
+@@ -81,7 +81,7 @@
+  * default timeslice is 100 msecs (used only for SCHED_RR tasks).
+  * Timeslices get refilled after they expire.
+  */
+-#define RR_TIMESLICE		(100 * HZ / 1000)
++#define RR_TIMESLICE		(150 * HZ / 1000)
