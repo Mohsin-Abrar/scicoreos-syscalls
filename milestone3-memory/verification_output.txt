@@ -1,0 +1,30 @@
+=== uname -r ===
+6.18.67-scicoreos-g10
+=== lsmod memstat ===
+memstat                16384  0
+=== Under-threshold test (32 MB) ===
+PID=9442 allocated and faulted 32 MB. Sleeping 30s...
+Group: 10 | Threshold: 64 MB
+Total RAM (KB): 3003040
+Free RAM  (KB): 269948
+Target PID: 9442 (memtest)
+Minor Page Faults (min_flt): 8455
+Major Page Faults (maj_flt): 0
+Virtual Memory Size (KB): 35460
+Resident Pages: 8600 (34400 KB)
+Memory Areas (map_count): 24
+=== Over-threshold test (80 MB) ===
+PID=9445 allocated and faulted 80 MB. Sleeping 30s...
+Group: 10 | Threshold: 64 MB
+Total RAM (KB): 3003040
+Free RAM  (KB): 211676
+Target PID: 9445 (memtest)
+Minor Page Faults (min_flt): 20745
+Major Page Faults (maj_flt): 0
+Virtual Memory Size (KB): 84612
+Resident Pages: 20889 (83556 KB)
+Memory Areas (map_count): 24
+=== dmesg memstat_g10 ===
+[29435.632196] memstat_g10: loaded (/proc/memstat_g10, threshold=64 MB)
+[29657.316314] memstat_g10: PID 9409 (memtest) RSS 76 MB exceeds 64 MB threshold
+[29831.590303] memstat_g10: PID 9445 (memtest) RSS 81 MB exceeds 64 MB threshold

@@ -19,3 +19,6 @@ sudo dmesg | grep -i "SciCoreOS" | tail -n 15
 
 ## Milestone 2 — CPU Scheduler (`milestone2-scheduler/`)
 Added custom `150 ms` `SCHED_RR` timeslice patch (`linux-6.18.67-scicoreos-g10`), `/proc/schedinfo_g10` module with policy/nice filtering, `schedtest` benchmark, and captured verification output.
+
+## Milestone 3 — Memory Management (`milestone3-memory/`)
+Added loadable `memstat.ko` kernel module exposing `/proc/memstat_g10` with a **64 MB** RSS threshold check and `dmesg` warning, `memtest.c` test harness, and captured verification output.
