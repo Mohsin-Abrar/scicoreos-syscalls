@@ -22,3 +22,6 @@ Added custom `150 ms` `SCHED_RR` timeslice patch (`linux-6.18.67-scicoreos-g10`)
 
 ## Milestone 3 — Memory Management (`milestone3-memory/`)
 Added loadable `memstat.ko` kernel module exposing `/proc/memstat_g10` with a **64 MB** RSS threshold check and `dmesg` warning, `memtest.c` test harness, and captured verification output.
+
+## Milestone 4 — Device Driver & I/O (`milestone4-devio/`)
+Added `group_dev.ko` character device driver exposing `/dev/group10` with a mutex-protected **3 KB** buffer and `ioctl` clear/count commands, `devtest.c` concurrent-writer test suite, and captured verification output.

@@ -1,0 +1,21 @@
+=== uname -r ===
+6.18.67-scicoreos-g10
+=== lsmod group_dev ===
+group_dev              20480  0
+=== /dev/group10 ===
+crw-rw-rw- 1 root root 239, 0 Dec 17 10:46 /dev/group10
+=== devtest output ===
+Buffer byte count after 2 concurrent writers: 1160 bytes (max 3072)
+Read back 1160 bytes from /dev/group10
+Buffer byte count after GROUP_IOC_CLEAR: 0 bytes
+=== dmesg group10 ===
+[31077.506586] group10: buffer cleared via ioctl
+[31077.506613] group10: device closed
+[31117.948582] group10: device opened
+[31117.948603] group10: buffer cleared via ioctl
+[31117.950488] group10: device opened
+[31117.950797] group10: device closed
+[31117.951135] group10: device opened
+[31117.951352] group10: device closed
+[31117.951814] group10: buffer cleared via ioctl
+[31117.951828] group10: device closed
